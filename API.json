@@ -1,0 +1,32 @@
+[{
+    "dado1":{
+        "id": 1,
+        "nome": "Robertinho"
+    },
+    "dado2":{
+        "id": 2,
+        "nome": "Mr Game & watch"
+    },
+    "dado3":{
+
+        "id": 3,
+        "nome": "99"
+    },
+    "dado4":{
+
+        "id": 4,
+        "nome": "Querosene"
+    },
+    "dado5":{
+
+        "id": 5,
+        "nome": "Domingo"
+    },
+    "dado6":{
+        
+        "id": 6,
+        "nome": "Hector"
+    }
+}
+
+]

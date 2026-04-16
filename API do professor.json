@@ -1,0 +1,14 @@
+[
+{
+    "ID": 1,
+    "nome": "Qualquer nome",
+    "idade": 1,
+    "gostos": ["dormir","caminhar","comer"]
+},
+{
+    "ID": 2,
+    "nome": "Qualquer nome",
+    "idade": 1,
+    "gostos": ["dormir","caminhar","comer"]   
+}
+]
